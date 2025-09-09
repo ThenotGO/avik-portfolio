@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avik - Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/f2e07ed9cb.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <!------------------------navbar----------------------->
+
+      <nav>
+        <div class="left">Avik's Portfolio</div>
+        <div class="right">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!----------------------first section text ---------------------->
+
+    <main id="home">
+      <section class="firstSection fade-in">
+        <div class="leftSection">
+          Hi, My name is <span class="purple">Avik</span>
+
+          <div>and I am an Aspiring</div>
+          <span id="element"></span>
+        </div>
+
+        <div class="rightSection">
+          <img src="bg.png" alt="" />
+        </div>
+      </section>
+    </main>
+
+    <!------------------about section------------------>
+
+    <div class="about">
+      <div class="container">
+        <div class="row" id="about">
+          <div class="about-col-1 slide-in-left">
+            <img src="bg-about.png" />
+          </div>
+          <div class="about-col-2 slide-in-right">
+            <h1 class="sub-title">About Me</h1>
+            <p>
+              Hi, I’m Avik Chatterjee, 18 years old. From 2020–22, I explored
+              Reverse Engineering, building my problem-solving foundation.
+              Between 2022–24, I shifted to Web Development, creating and
+              customizing digital experiences. Now in 2024–25, I focus on AI
+              Integration Engineering, combining automation with intelligent
+              systems.
+            </p>
+            <div class="tab-tiles">
+              <p class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('experience')">
+                Experience
+              </p>
+            </div>
+
+            <!-----------------------SKILLS---------------------->
+
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li>
+                  <span>Web Development</span><br />Web/Web App Development
+                </li>
+                <li>
+                  <span>AI Integration Engineering</span><br />Hybrid AI
+                  development/External Api Integration
+                </li>
+                <li>
+                  <span>Reverse Engineering</span><br />Decompilation/Debugging
+                  & Runtime Analysis
+                </li>
+              </ul>
+            </div>
+
+            <!----------------------EXPERIENCE---------------------->
+
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li>
+                  <span>2024 - Current</span><br />Implemented LLM-powered
+                  features using OpenAI and custom APIs
+                </li>
+                <li>
+                  <span>2022 - 2024</span><br />Worked with localization and
+                  i18n tools to support multilingual web experiences.
+                </li>
+                <li>
+                  <span>2020 - 2022</span><br />Recreated source-level logic
+                  from stripped executables & Runtime Analysis
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-----------------------Services Section----------------------->
+
+    <div id="services">
+      <div class="container">
+        <h1 class="sab-title">My Services</h1>
+        <div class="services-list">
+          <div class="slide-in-up">
+            <i class="fa-solid fa-code" id="icon"></i>
+            <h2>Web Development</h2>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit
+              voluptatibus hic nobis, reiciendis nemo voluptas? Sunt, aperiam
+              minus, incidunt mollitia dignissimos nobis maxime aut eligendi
+              odio error dolores porro iure.
+            </p>
+            <a href="/">Read More</a>
+          </div>
+          <div class="slide-in-up">
+            <i class="fa-solid fa-code-branch" id="icon"></i>
+            <h2>AI Integration Engineering</h2>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit
+              voluptatibus hic nobis, reiciendis nemo voluptas? Sunt, aperiam
+              minus, incidunt mollitia dignissimos nobis maxime aut eligendi
+              odio error dolores porro iure.
+            </p>
+            <a href="/">Read More</a>
+          </div>
+          <div class="slide-in-up">
+            <i class="fa-solid fa-crop" id="icon"></i>
+            <h2>Reverse Engineering</h2>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit
+              voluptatibus hic nobis, reiciendis nemo voluptas? Sunt, aperiam
+              minus, incidunt mollitia dignissimos nobis maxime aut eligendi
+              odio error dolores porro iure.
+            </p>
+            <a href="/">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-----------------------contact section----------------------->
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left slide-in-left">
+            <h1 class="sub-title" id="contact-bottom">Contact Me</h1>
+            <p><i class="fa-solid fa-paper-plane"></i>cavik2020@gmail.com</p>
+            <p><i class="fa-solid fa-square-phone"></i>+91 8447700716</p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/avik.chatterjee.3785"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="/"><i class="fa-brands fa-twitter"></i></a>
+              <a href="/"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a
+                href="https://www.instagram.com/envy.zevyn/?utm_source=ig_web_button_share_sheet"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+            </div>
+            <a href="" class="btn btn2">Download CV</a>
+          </div>
+          <div class="contact-right slide-in-right">
+            <form action="">
+              <input type="text" placeholder="Your Name" />
+              <input type="email" placeholder="Your Email" />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>© 2025 Avik. All rights reserved.</p>
+      </div>
+    </div>
+
+    <!-------------------typed.js-------------------->
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      var typed = new Typed("#element", {
+        strings: [
+          "Web Developer",
+          "AI Integration Engineer",
+          "Reverse Engineer",
+        ],
+        typeSpeed: 50,
+      });
+
+      /*----------------------tab section animation js----------------------*/
+
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+
+      /*----------------------fade in animation js----------------------*/
+
+      // Fade-in effect using IntersectionObserver
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        {
+          threshold: 0.4, // Adjust threshold to control when animation triggers
+        }
+      );
+
+      document
+        .querySelectorAll(
+          ".fade-in, .slide-in-left, .slide-in-right, .slide-in-up"
+        )
+        .forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
